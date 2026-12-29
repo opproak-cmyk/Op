@@ -1,0 +1,6 @@
+{
+  "name": "घर निर्माण",
+  "description": "घर बनाउन आवश्यक कागजात, सामग्री, अनलाइन प्रक्रिया (e-BPS), लागत अनुमान र उत्तम निर्माण टिप्स गाइड।",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

@@ -1,0 +1,18 @@
+<resources>
+    <string name="app_name">घर निर्माण</string>
+    <string name="nav_home">गृह</string>
+    <string name="nav_essentials">चाहिन्छ</string>
+    <string name="nav_online">अनलाइन</string>
+    <string name="nav_tips">राम्रो टिप्स</string>
+    <string name="cd_hero_house">आधुनिक नेपाली घरको बाहिरी दृश्य</string>
+    <string name="cd_online_blueprint">अनलाइन नक्सा पास र डिजिटल योजना</string>
+    <string name="cd_materials_site">गुणस्तरीय निर्माण सामग्रीहरू</string>
+    <string name="cd_best_practices">हावादार र घाम लाग्ने आधुनिक बैठक कोठा</string>
+    <string name="cd_search">खोज्नुहोस्</string>
+    <string name="cd_close">बन्द गर्नुहोस्</string>
+    <string name="cd_bookmark">सुरक्षित गर्नुहोस्</string>
+    <string name="cd_bookmarked">सुरक्षित गरिएको</string>
+    <string name="cd_add_task">नयाँ काम थप्नुहोस्</string>
+    <string name="cd_delete_task">हटाउनुहोस्</string>
+    <string name="cd_open_link">वेबसाइट खोल्नुहोस्</string>
+</resources>
